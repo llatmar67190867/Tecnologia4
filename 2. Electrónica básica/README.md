@@ -85,3 +85,7 @@ Resistencia=(Voltaje<sub>fuente</sub>-Voltaje<sub>LED</sub>)/Intensidad<sub>LED<
 Distribución NPN (No penetra) Código CBC 548 C. 38 veces más.
 ## Relés
 Los relés son un componente electrónico
+
+<p align="center">
+<img src="Imágenes/CIRCUITO RELÉ.jpg" width="1000" height="800" />
+</p>
