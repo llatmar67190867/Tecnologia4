@@ -86,6 +86,8 @@ Distribución NPN (No penetra) Código CBC 548 C. 38 veces más.
 ## Relés
 Los relés son un componente electrónico
 
+### Circuito ejemplo de un relé
+El objetivo del siguiente circuito es conseguir que un motor gire en una dirección u otra según la cantidad de luz que recibe un LDR, y por tanto, la resistencia que emite este. 
 <p align="center">
 <img src="Imágenes/CIRUCUITO RELÉ.png" width="1000" height="800" />
 </p>
