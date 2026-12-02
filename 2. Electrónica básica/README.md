@@ -87,5 +87,5 @@ Distribución NPN (No penetra) Código CBC 548 C. 38 veces más.
 Los relés son un componente electrónico
 
 <p align="center">
-<img src="Imágenes/CIRCUITO RELÉ.png" width="1000" height="800" />
+<img src="Imágenes/CIRUCUITO RELÉ.png" width="1000" height="800" />
 </p>
