@@ -91,3 +91,8 @@ El objetivo del siguiente circuito es conseguir que un motor gire en una direcci
 <p align="center">
 <img src="Imágenes/CIRUCUITO RELÉ.png" width="1000" height="800" />
 </p>
+
+<p align="center">
+<img src="Imágenes/CIRCUITO SIMBÓLICO RELÉ.PNG" width="1000" height="800" />
+</p>
+
