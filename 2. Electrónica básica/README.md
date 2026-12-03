@@ -81,8 +81,8 @@ Ahora, debemos averiguar el voltaje que le debemos proporcionar al LED desde la 
 Resistencia=(Voltaje<sub>fuente</sub>-Voltaje<sub>LED</sub>)/Intensidad<sub>LED</sub> ⟶ 220Ω=(V<sub>fuente</sub>-4'6V)/0'02A ⟶ 220Ω*0'02A+4'6V=V<sub>fuente</sub> ⟶ 9=V<sub>fuente</sub>
 
 ## Transistores
+Distribución NPN (No penetra) Código CBC 548 C. 38 veces de ganancia.
 
-Distribución NPN (No penetra) Código CBC 548 C. 38 veces más.
 ## Relés
 Los relés son un componente electrónico
 
