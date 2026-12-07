@@ -99,6 +99,27 @@ También existen distintas variedades de estas LDR:
 
 ### NTC
 ---
+Las resistencias NTC son resistencias variables cuyo valor de resistencia disminuye cuanta más temperatura detecte. También tiene dos patillas sin polaridad. Están fabricadas de materiales semiconductores cerámicos (mezclas sintetizadas de óxidos metálicos como níquel, manganeso, cobalto, hierro o cobre). En frío, los electrones estás muy juntos a los átomos del óxido, por lo que hay pocos portadores de cargas libres y su resistencia es considerablemente alta. Cuando estas se calientan, la energía térmica libera estos electrones y aumenta su conductividad, provocando que su valor de la resistencia baje de forma exponencial. Sirven para diferentes cosas, pero principalmente se utilizan como sensores de temperatura, como limitadores de corriente y arranque y como compensación térmica en diferentes circuitos. En este caso, no realizamos ninguna práctica con ellos ya que era innecesaria e irrelevante, nos centramos en otros componentes.
+---
+Aquí podemos ver una imagen real y su símbolo eléctrico:
+---
+Existen distintas variedades de estas resistencias variables:
+
+·**Según su encapsulado y forma física (tipo disco/lentaja, de perla encapsuladas en vidrio, montaje superficial, sondas encapsuladas en vainas metálicas o plásticas y con terminal de ojal)**
+
+·**Según su función (NTC de medición o limitadoras de corriente)**
+---
+También tienen diferentes aplicaciones de uso:
+
+·**Impresión 3D y fabricación (control térmico del extrusor y la cama de impresión)**
+
+·**Electrónica de consumo y baterías (Seguridad en carga rápida y protección de fuentes de alimentación)**
+
+·**Electrodomésticos y climatización (Calderas y termos, neveras y aires acondicionados, cafeteras express y lavadoras)**
+
+·**Automoción (Gestor del motor y climatizador automático)**
+
+·**Medicina e industria (Termómetros clínicos digitales y compensación de osciladores de cristal)**
 
 ### PTC
 ---
