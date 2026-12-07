@@ -48,6 +48,7 @@ Las resitencias fijas tienen varias y bastantes aplicaciones, pero las que nosot
 Las resistencias variables, como dice su nombre, pueden variar su resistencia en función de diferentes situaciones o dentro de sus capacidades. Existen distintos tipos de resistencias variables que cambian su valor de diferentes formas, las cuales tenemos debajo: 
 
 ### Potenciómetro
+---
 Un potenciómetro es una resistencia variable que tiene tres terminales. Este permite variar su resistencia de forma manual girando un eje o deslizando una palanca. Interiormente está hecho de un material resistivo, como los que hemos visto antes con las resistencias fijas, que entre sus dos extremos si que tiene un valor fijo. Los dos extremos del arco están conectados a los terminales 1 y 3. El terminal 2 es un contacto metálico que al girar el eje o deslizar una palanca se mueve y roza por la pista resistiva. Al moverse el cursor, la pista se divide en dos tramos, cada uno con un valor correspondiente. Cuantos más cerca esté el cursor de un extremo, un tramo va a ir teniendo menos resistencia (el que se acerca más al extremo en cuestión) y el otro va a ir aumentando (el tramo del extremo del que se está alejando el cursor). Aunque los dos tramos nos den valores de resistencia diferentes, si sumamos los dos tramos, nos tiene que dar obligatoriamente el valor total de resistencia que tenga el potenciómetro. Estos potenciómetros se usan en su mayoría para regular el volumen y tono en equipos de sonido, controlar valores o diferentes aparatos conectados a placas de Arduino o ESP 32, por ejemplo, o como calibración interna de los componentes internos de los aparatos que utilizamos hoy en día. 
 
 Debajo podemos ver una imagen del potenciómetro, como los que tenemos en el instituto, y también su símbolo eléctrico en un circuito:
@@ -60,6 +61,7 @@ Los potenciómetros tienen distintas variedades según su accionamiento mecánic
 
 
 ### LDR
+---
 Una LDR o fotorresistencia es una resistencia variable cuyo valor de resistencia aumenta o disminuye según la cantidad de luz que incide en ella. Está fabricada con una pista fina en zigzag de un material semiconductor de alta resistencia, normalmente sulfuro de cadmio o selenuro de cadmio, sobre una base de cerámica aislante, protegida por una cápsula transparente. Estas LDR funcionan gracias al efecto fotoconductor. Cuando se encuentra a oscuras, apenas hay electrones libres en el material, por lo tanto su resistencia es altísima. Cuando hay luz, los fotones golpean el material semiconductor y libera electrones, aumentando drásticamente su conductividad, y haciendo que su resistencia caiga. Tiene dos patillas, las cuales no tienen polaridad, por lo tanto, podemos conectar cualquiera al positivo y cualquiera al negativo. Estas LDR sirven principalmente como sensores económicos para saber si es de día o de noche, activar dispositivos según la iluminación o saber si un objeto interrumpe la luz que se emite hacia un sensor de este tipo. 
 
 ---
@@ -96,8 +98,10 @@ También existen distintas variedades de estas LDR:
 
 
 ### NTC
+---
 
 ### PTC
+---
 
 ## Condensadores
 Un condensador es un componente electrónico pasivo con dos terminales que almacena energía de forma temporal en un campo eléctrico. Existen dos tipos de condensadores según sus terminales. Unos tienen polaridad, es decir que tienes que conectar un terminal al positivo y otro al negativo, y no se puede cambiar. Y los otros no tienen polaridad, es decir, da igual donde conectes el positivo y negativo, no interfiere. Por dentro, están compuestos de dos tiras de aluminio, y entre estos hay una tira de papel o cerámica que actúa como aislante. 
