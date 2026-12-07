@@ -204,10 +204,33 @@ También podemos ver un vídeo justo debajo en el que vemos como se apaga el LED
 ## Diodos (Normal, Zener y LED)
 
 ### Diodo normal
+Un diodo es un componente semiconductor de dos terminales que funciona como una válvula de sentido único que deja pasar la corriente en solo una dirección, cuando quiere pasar en dirección contraria corta la corriente. Este en este caso si que tiene polaridad, y sí que importa donde conectes sus patillas. El ánodo, o patilla positiva, es por donde entra la corriente, y el cátodo, o patilla negativa, es por donde sale. Se puede identificar esta patilla porque tiene una banda o anillo pintado, normalmente de color gris, que la caracteriza. 
+
+Su funcionamiento interno es el siguiente: Está hecho de un cristal semiconductor, generalmente silicio, dividido en zonas tratadas químicamente, denominando a esto unión P-N (una zona tipo P con falta de lectrones y la de tipo N que tiene exceso de elctrones). Si se conecta el positivo de la pila al ánodo y el negativo al cátodo, las cargas se empujan hacia el centro, la barrera interna se rompe y dejan pasar la corriente con facilidad. Si se conectan al revés, las cargas se separan hacia los extremos, la barrera interna se ensancha y no deja pasar la corriente. 
+
+---
+
+Aquí podemos ver una imagen y su símbolo eléctrico:
+
+---
 
 ### Diodo Zener
+Este es un tipo de diodo especial diseñado para conducir la corriente en sentido contrario de forma controlada cuando se alcanza un voltaje específico, llamado tensión Zener, sin destruirse. Está hecho de lo mismo que un didod normal, solo que durante su fabricación se le añade una concentración de impurezas adicional. Si se conecta como un diodo normal, se obtiene la misma función, ahora si se conecta al contrario, activamos su función estrella. Si el voltaje de la corriente es menor que su tensión Zener (Zener de 5'1V que recibe 3V), bloquea la corriente como un diodo normal porque no llega al voltaje suficiente. En cambio, si el voltaje de la corriente supera la tensión Zener (por ejemplo, 9V), se produce el efecto Zener, el diodo abre paso y deja pasar la corriente hacia la tierra, haciendo que el voltaje en cada uno de sus extremos sea exactamente 5'1V, como hemos expuesto en el caso. 
+
+---
+
+Aquí podemos ver una imagen real y su símbolo eléctrico:
+
+---
 
 ### Diodo LED
+El diodo LED es un tipo de diodo que emite luz cuando la corriente eléctrica pasa en el sentido correcto. Este tiene polaridad al igual que el resto de diodos, y se diferencia por la longitud de sus patillas. La patilla más larga es el ánodo y la corta el cátodo. Si se conectan al revés, no dejará pasar la corriente y no emitirá luz. A diferencia de los otros diodos, están hechos de materiales semiconductores especiales como el arseniuro de galio, fosfuro de galio o nitruro de galio e indio encapsulados dentro de una lente de resina epoxi transparente o coloreada. Funciona exactamente al igual que un diodo normal, solo que en normal la energía que se pierde se libera en forma de calor y en el LED se libera en forma de fotones, es decir, luz. El color del LED no depende del color del casquillo que lo proteja, sino del material semiconductor que lleve el chip interno. Para proteger al LED, siempre debe de ir acompañado de una resistencia en serie que limite la corriente, o se quemará.  
+
+---
+
+Aquí podemos ver una imagen real y su símbolo eléctrico:
+
+---
 
 Antonio nos propuso la siguiente cuestión. Trataba de lo siguiente: Calcular el voltaje de la fuente de alimentación necesario para hacer funcionar un diodo LED azul, sabiendo que el diodo LED está protegido por una resistencia, teniendo en cuenta también la intensidad del LED. Cada un tiene sus valores, que nos dio Antonio a cada uno al azar. Debajo podemos ver el ejercicio propuesto con la fórmula a seguir. Lo único que debemos hacer es sustituir los valores que nos otorgó Antonio a cada uno. Mis valores fueron los siguientes: 
 
@@ -217,6 +240,18 @@ Antonio nos propuso la siguiente cuestión. Trataba de lo siguiente: Calcular el
 
 Ahora, debemos averiguar el voltaje que le debemos proporcionar al LED desde la fuente de alimentación, teniendo en cuenta los valores anteriores. 
 Resistencia=(Voltaje<sub>fuente</sub>-Voltaje<sub>LED</sub>)/Intensidad<sub>LED</sub> ⟶ 220Ω=(V<sub>fuente</sub>-4'6V)/0'02A ⟶ 220Ω*0'02A+4'6V=V<sub>fuente</sub> ⟶ 9=V<sub>fuente</sub>
+
+---
+
+Como las variedades de los diodos están explicadas, pasamos directamente con las aplicaciones de uso:
+
+·**Convertir corriente alterna en continua**
+
+·**Protección de circuitos y componentes (Contra conexiones al revés, picos de motores y relés y sobretensiones)**
+
+·**Estabilizar y fijar voltajes**
+
+·**Iluminación, indicadores y pantallas**
 
 ## Transistores
 Distribución NPN (No penetra) Código CBC 548 C. 38 veces de ganancia.
