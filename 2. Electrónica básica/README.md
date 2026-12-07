@@ -60,9 +60,32 @@ Los potenciómetros tienen distintas variedades según su accionamiento mecánic
 
 
 ### LDR
+Una LDR o fotorresistencia es una resistencia variable cuyo valor de resistencia aumenta o disminuye según la cantidad de luz que incide en ella. Está fabricada con una pista fina en zigzag de un material semiconductor de alta resistencia, normalmente sulfuro de cadmio o selenuro de cadmio, sobre una base de cerámica aislante, protegida por una cápsula transparente. Estas LDR funcionan gracias al efecto fotoconductor. Cuando se encuentra a oscuras, apenas hay electrones libres en el material, por lo tanto su resistencia es altísima. Cuando hay luz, los fotones golpean el material semiconductor y libera electrones, aumentando drásticamente su conductividad, y haciendo que su resistencia caiga. Tiene dos patillas, las cuales no tienen polaridad, por lo tanto, podemos conectar cualquiera al positivo y cualquiera al negativo. Estas LDR sirven principalmente como sensores económicos para saber si es de día o de noche, activar dispositivos según la iluminación o saber si un objeto interrumpe la luz que se emite hacia un sensor de este tipo. 
 
-830 Ω con luz ambiental
-3450 Ω con luz tapada
+Aquí podemos ver una imagen real y su símbolo eléctrico:
+
+Tuvimos que realizar una práctica para ver cuanto valor de resistencia nos daba una LDR en dos situaciones, en luz ambiental y a oscuras, midiendo lógicamente con el polímetro. Fue simplemente conocer posibles valores. En nuestro caso, con luz ambiental, nos dio 830Ω, porque como ya sabemos, cuanta más luz detecte, menos resistencia habrá. Con la luz tapada, nos dio 3450Ω, ya que cuanta menos luz o más oscuridad detecte (que es lo mismo), más resistencia tendrá. En este caso, es una resistencia con muy poco valor. 
+
+Estas LDR tienen diferentes aplicaciones: 
+
+·**Alumbrado público, doméstico e iluminación de vehículos**
+
+·**Regulación de brillo en dispositivos móviles**
+
+·**Sistemas de seguridad y conteo**
+
+·**Seguidores solares y robots seguidores de la luz**
+
+·**Fotómetros básicos y control de persianas y toldos domésticos**
+
+También existen distintas variedades de estas LDR:
+
+·**Según su material (Sulfuro de cadmio, selenuro de cadmio, sulfuro o selenuro de plomo o sin cadmio, que son más ecológicas)**
+
+·**Según su encapsulado (Recubiertas de resina epoxi o herméticas)**
+
+·**Según su tamaño y rango óhmico**
+
 
 ### NTC
 
