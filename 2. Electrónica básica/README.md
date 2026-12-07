@@ -34,12 +34,30 @@ Después de toda la explicación que nos dio Antonio, nos dio una resistencia a 
 
 El supuesto valor de la resistencia era de 220Ω, pero cuando medí sus valores con el polímetro me dio 218Ω. Podemos comprobar comprobamos la tolerancia de la resistencia, debemos seguir el proceso matemático siguiente: 5% de X= (X*5)/100. Este valor es el error que se puede cometer en cuanto al valor total de la resistencia, por arriba o por abajo. Vamos a calcular lo que puede variar el valor de la resistencia en mi caso: 5% de 220=(200*5)/100=11Ω. Este valor que nos da, como he mencionado antes, puede variar por encima o por debajo, es decir, que la resistencia puede estar entre los 231Ω y los 209Ω, si sumamos o restamos 11 al valor que nos indica la resistencia. Como el valor medido con el polímetro es de 218Ω, la tolerancia se cumple correctamente.
 
+En los circuitos eléctricos, los diferentes componentes tienen su correspondiente símbolo eléctrico cuando se representan en papel, programa informático, etc. Aquí debajo podemos ver los dos que puede tener la resistencia fija: 
+
+Existen distintos tipos de resistencias según el material interno del que está hecha y según el encapsulado y montaje:
+
+**Según material del que está hecha:** De película de carbono, película metálica, óxido metálico, bobinas de hilo, película gruesa y delgada o de composición de carbono.
+
+**Según encapsulado y montaje:** Axiales (las que utilizamos nosotros), SMD (pequeños bloques con códigos numéricos que se sueldan directamente a una placa) o redes de resistencias (varias resistencias fijas dentro de un mismo encapsulado para ahorrar espacio en los circuitos).
+
+Las resitencias fijas tienen varias y bastantes aplicaciones, pero las que nosotros hemos trabajado principalmente son para la protección de componentes, es decir, limitar el paso de la corriente para que los elementos no de rompan o dejen de funcionar, y como divisores de tensión, que es básicamente la conexión de resistencias en serie para convertir un voltaje más grande en otro más pequeño. 
+
 ## Resistencias variables (Potenciómetro, NTC, PTC, y LDR)
+Las resistencias variables, como dice su nombre, pueden variar su resistencia en función de diferentes situaciones o dentro de sus capacidades. Existen distintos tipos de resistencias variables que cambian su valor de diferentes formas, las cuales tenemos debajo: 
 
 ### Potenciómetro
-Valor total del potenciómetro=435k
-Patilla izquierda=240k 
-" derecha= 103k
+Un potenciómetro es una resistencia variable que tiene tres terminales. Este permite variar su resistencia de forma manual girando un eje o deslizando una palanca. Interiormente está hecho de un material resistivo, como los que hemos visto antes con las resistencias fijas, que entre sus dos extremos si que tiene un valor fijo. Los dos extremos del arco están conectados a los terminales 1 y 3. El terminal 2 es un contacto metálico que al girar el eje o deslizar una palanca se mueve y roza por la pista resistiva. Al moverse el cursor, la pista se divide en dos tramos, cada uno con un valor correspondiente. Cuantos más cerca esté el cursor de un extremo, un tramo va a ir teniendo menos resistencia (el que se acerca más al extremo en cuestión) y el otro va a ir aumentando (el tramo del extremo del que se está alejando el cursor). Aunque los dos tramos nos den valores de resistencia diferentes, si sumamos los dos tramos, nos tiene que dar obligatoriamente el valor total de resistencia que tenga el potenciómetro. Estos potenciómetros se usan en su mayoría para regular el volumen y tono en equipos de sonido, controlar valores o diferentes aparatos conectados a placas de Arduino o ESP 32, por ejemplo, o como calibración interna de los componentes internos de los aparatos que utilizamos hoy en día. 
+
+Debajo podemos ver una imagen del potenciómetro, como los que tenemos en el instituto, y también su símbolo eléctrico en un circuito:
+
+Hicimos una práctica con una práctica con el potenciómetro que consistía en comprobar lo que he explicado antes, comprobar que los dos tramos del potenciómetro marcados por la posición de la patilla que pusimos de forma aleatoria nos diera con las suma de estos el valor total de la resistencia del potenciómetro. Pusimos la patilla en una posición aleatoria, como he dicho antes. Para realizar las mediciones, necesitamos un polímetro. Conectamos la punta positiva a uno de los terminales del arco resistivo (1 o 3) y la punta negativa al terminal 2, el cursor (aunque da igual cual punta conectemos a cada terminal porque no tiene polaridad, pero nosotros lo hicimos así). Primero, conectando en la patilla 1, nos dio un valor de 240KΩ. Posteriormente, en la patilla 3, 103KΩ. Si sumamos estos dos valores, nos da 303KΩ, y comparando con el valor total del potenciómetro, que era de 435KΩ, observamos como no concuerda con el valor total. Esto, básicamente, la única explicación que tiene es que el potenciómetro estaba desgastado o estropeado por tanto uso que se le había dado.
+
+Básicamente, sus aplicaciones de uso ya las he mencionado antes con sus utilidades, es decir, para que sirve. 
+
+Los potenciómetros tienen distintas variedades según su accionamiento mecánico (rotatorios, deslizantes o multivuelta), según su formato de uso y tamaño (mando, de ajuste interno, dobles o estéreos y con interruptor integrado), según su curva de variación (logarítmicos, lineales o antilogarítmicos) y según su material (de pista de carbón, cerámica más metal, bobinados y potenciómetros digitales).
+
 
 ### LDR
 
