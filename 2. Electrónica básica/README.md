@@ -131,6 +131,31 @@ También tienen diferentes aplicaciones de uso:
 ### PTC
 ---
 
+Las resistencias PTC son resistencias variables que aumentan su valor de resistencia conforme aumenta la temperatura detectada. Sirven para cortar la corriente automáticamente de un circuito cuando hay un exceso de calor o un corto para proteger los componentes. Básicamente, funciona como un fusible que se arregla solo. Funcionan al contrario que las NTC. En frío, dejan pasar los electrones con normalidad, pero cuando la temperatura aumenta, su resistencia aumenta con ella, se dispara e impide el paso de la corriente. Por dentro, funcionan mediante un cambio físico en su material interno provocado por el calor. Según su fabricación, funcionan de una manera o de otra: 
+
+·**Poliméricas**: Hechas de un plástico conductor recubierto de partículas de carbono. Cuando está fría, el plástico está contraido y las partículas se tocan, por lo tanto hay conductividad. Si se calienta, el plástico se dilata, separa las partículas e impide el paso de la corriente. Cuando se enfría, vuelve a su funcionamiento normal.
+
+·**Cerámicas (Titanio de bario):** Formadas por una pastilla cerámica que cuando alcanza una temperatura crítica, conocida como temperatura de Curie, cambia su estructura interna y crea diferentes barreras, frenando de golpe el paso de los electrones.
+
+·**Lineales:** están hechas de silicio dopado. Funcionan igual que las cerámicas, aunque en este caso el valor de la resistencia sube de forma suave y progresiva. 
+
+---
+
+Aquí vemos una imagen real y su símbolo eléctrico:
+
+---
+
+Como ya hemos hablado de sus variantes cuando hemos explicado su funcionamiento interno, vamos a pasar directamente a sus aplicaciones:
+
+·**Fusible rearmable (Protege puertos USB, placas como la Arduino o ESP32 y baterías. Es decir, si hay corto, frena la corriente protegiendo los componentes)**
+
+·**Protección de motores**
+
+·**Calefactores autorregulabes**
+
+·**Medición de temperatura**
+
+
 ## Condensadores
 Un condensador es un componente electrónico pasivo con dos terminales que almacena energía de forma temporal en un campo eléctrico. Existen dos tipos de condensadores según sus terminales. Unos tienen polaridad, es decir que tienes que conectar un terminal al positivo y otro al negativo, y no se puede cambiar. Y los otros no tienen polaridad, es decir, da igual donde conectes el positivo y negativo, no interfiere. Por dentro, están compuestos de dos tiras de aluminio, y entre estos hay una tira de papel o cerámica que actúa como aislante. 
 
