@@ -159,14 +159,45 @@ Como ya hemos hablado de sus variantes cuando hemos explicado su funcionamiento 
 ## Condensadores
 Un condensador es un componente electrónico pasivo con dos terminales que almacena energía de forma temporal en un campo eléctrico. Existen dos tipos de condensadores según sus terminales. Unos tienen polaridad, es decir que tienes que conectar un terminal al positivo y otro al negativo, y no se puede cambiar. Y los otros no tienen polaridad, es decir, da igual donde conectes el positivo y negativo, no interfiere. Por dentro, están compuestos de dos tiras de aluminio, y entre estos hay una tira de papel o cerámica que actúa como aislante. 
 
-Al aplicarle un voltaje, las cargas eléctricas se acumulan en las placas. Este no es como la batería, no almacena la energía con procesos químicos, sino de manera electroestática. Esto le permite cargar y descargar la energía de forma rápida. Su capacidad de guardar la carga eléctrica se mide en Faradios (F). Normalmente, no se suelen medir en así, se suelen medir en microfaradios (µF) o milifaradios (mF). Aquí podemos observar una imagen sobre el condensador: 
+Al aplicarle un voltaje, las cargas eléctricas se acumulan en las placas. Este no es como la batería, no almacena la energía con procesos químicos, sino de manera electroestática. Esto le permite cargar y descargar la energía de forma rápida. Su capacidad de guardar la carga eléctrica se mide en Faradios (F). Normalmente, no se suelen medir en así, se suelen medir en microfaradios (µF) o milifaradios (mF). 
+
+---
+
+Podemos ver una imagen real y su símbolo eléctrico: 
 
 <p align="center">
 <img src="Imágenes/CONDENSADOR.jpg" width="300" height="400" />
 </p>
 
+---
+
+Los principales tipos de condensadores son los siguientes:
+
+·**Electrolíticos:** Son cilíndricos y si que tienen polaridad, tienen mucha capacidad de almacenamiento y se utilizan para estabilizar voltajes y alamacenar energía de fuentes de alimentación.
+
+·**Cerámicos:** Tienen forma de lenteja y sin polaridad, sin mucha capacidad y sirven para eliminar ruidos eléctricos y señales de alta frecuencia.
+
+·**Película plástica (o poliéster):** Forma de cajita rectangular sin polaridad. Muy precisos y estables, ideales para equipos de audio y circuitos con temporizador.
+
+---
+
+Tiene diferentes aplicaciones, que son las siguientes:
+
+·**Estabilizar voltajes:** Una corriente que varía, sube y baja, la estabiliza.
+
+·**Eliminar ruido eléctrico**: Absorbe pequeñas interferencias y picos de voltaje para que no se estropeen los componentes o placas en cuestión.
+
+·**Entregar picos rápidos de energía**: Se carga poco a poco para luego descargar toda su energía en milisegundos, cuando un componente necesita mucha energía de golpe.
+
+·**Controlar tiempos y retardos (un temporizador):** Se conjunta con una resistencia. Tarda un tiempo en cargarse y descargarse, lo que nos permite realizar pausas, o por ejemplo crear un semáforo, con luces intermitentes
+
+---
+
+En este caso si que realizamos una práctica, que consistía en medir el tiempo que tardaba en apagarse un diodo LED que estaba únicamente alimentado por un condensador previamente cargado por los 5V otorgados por una fuente de alimentación. Para ello, conectamos el condensador, la resistencia del LED y el diodo en paralelo, y de ahí sacamos dos cables para cargar el condensador. Justo debajo, podemos ver el tiempo que medimos nosotros que tardó un LED rojo en apagarse, con una resistencia de 220Ω, y la media total de los tiempos:
+
 Medición de tiempo de apagado del LED: 7,12";7,13";7,08";7,58";7,34";7,46"- Media total: 7,29" 
 
+También podemos ver un vídeo justo debajo en el que vemos como se apaga el LED de manera progresiva conforme se descarga el condensador. 
 
 [![](https://img.youtube.com/vi/MYl8VByhM8A/0.jpg)](https://www.youtube.com/watch?v=MYl8VByhM8A)
 
@@ -181,6 +212,7 @@ Medición de tiempo de apagado del LED: 7,12";7,13";7,08";7,58";7,34";7,46"- Med
 Antonio nos propuso la siguiente cuestión. Trataba de lo siguiente: Calcular el voltaje de la fuente de alimentación necesario para hacer funcionar un diodo LED azul, sabiendo que el diodo LED está protegido por una resistencia, teniendo en cuenta también la intensidad del LED. Cada un tiene sus valores, que nos dio Antonio a cada uno al azar. Debajo podemos ver el ejercicio propuesto con la fórmula a seguir. Lo único que debemos hacer es sustituir los valores que nos otorgó Antonio a cada uno. Mis valores fueron los siguientes: 
 
 ·LED de color azul con una intensidad de 0'02 A y un consumo de voltaje de 4'6 V. 
+
 ·Resistencia de 4 bandas: Rojo-Rojo-Marrón-Dorado. Esto equivale a 220 Ω, con una tolerancia de ±5%.
 
 Ahora, debemos averiguar el voltaje que le debemos proporcionar al LED desde la fuente de alimentación, teniendo en cuenta los valores anteriores. 
