@@ -321,6 +321,8 @@ Un relé normal funciona por el elctromagnetismo, y tiene dos circuitos o partes
 
 -**Normalmente abierto (NA):** Cuando está en reposo, está separado de COM y solo se juntan cuando se activa el relé. 
 
+---
+
 Su funcionamiento es el siguiente: 
 
 Primero, cuando está en reposo, el COM está conectado junto al NC, es decir, que la bobina/circuito de excitación no está activado. Por lo tanto, la corriente no puede pasar.
@@ -328,6 +330,34 @@ Primero, cuando está en reposo, el COM está conectado junto al NC, es decir, q
 Segundo, cuando esta bobina se activa, se activa con ella el electroimán y atrae hacia él la pieza metálica del curcuito de excitación, se escucha un clic, por lo tanto, el muelle vence y se conecta el COM con el NA, por lo tanto permite el paso de la corriente.
 
 Tercero, cuando el circuito de excitación vuelve al reposo, el NA se separa del COM y el NC vuelve junto al COM, impidiendo de nuevo el paso de la corriente. 
+
+---
+
+Aquí vemos una imagen real y su símbolo eléctrico:
+
+---
+
+Existen diferentes variedades de los relés, las cuales las principales son las siguientes: 
+
+·**Relé estándar:** El clásico de caja azul o negra con bobina y contactos físicos que hacen "clic". Es económico, soporta corriente alterna y continua, y aísla muy bien, pero tiene desgaste mecánico tras cientos de miles de activaciones. Dentro de estos, están los de 5 y 8 patillas. Los de 5 patillas solo tienen el circuito de excitación y un solo interruptor conmutador, sin embargo, los de 8 patillas tienen el circuito de excitación y dos interruptores conmitadores totalmente independientes.
+
+·**Relé de estado sólido** No tiene bobina ni piezas móviles. Funciona por dentro usando semiconductores. Es totalmente silencioso, dura muchísimo más y cambia de posición rápidamente, aunque es más caro y se calienta más.
+
+·**Relé Reed** Muy pequeño y rápido. Lleva dos láminas metálicas flexibles encerradas dentro de una ampolla de vidrio al vacío o con gas inerte rodeada por una bobina. Se usa en instrumentación y sensores magnéticos.
+
+·**Relé biestable** Solo necesita un pulso breve de corriente para cambiar de posición y se queda bloqueado en ese estado (abierto o cerrado) sin gastar energía hasta que recibe otro pulso inverso. Ideal para sistemas con baterías.
+
+---
+
+Tienen distintas aplicaciones de uso:
+
+·**Domótica y automatización del hogar:** Encender luces de casa, activar persianas eléctricas, calefacción o elementos de control desde el móvil.
+
+·**Automoción:** En los coches hay cajas llenas de relés para activar elementos de mucho consumo usando interruptores pequeños en el salpicadero sin que pase mucha corriente por los mandos.
+
+·**Protección y seguridad industrial:** Desconectar maquinaria pesada de forma segura o aislar circuitos de control delicados frente a altas tensiones.
+
+---
 
 ### Circuito ejemplo de un relé
 El objetivo del siguiente circuito es conseguir que un motor gire en una dirección u otra según la cantidad de luz que recibe un LDR, y por tanto, la resistencia que emite este. Existen dos partes del circuito: una que alimenta el circuito de excitación donde se encuentra la LDR que gestione la resistencia y el otro el circuito del relé que regula la polaridad en las diferentes situaciones del motor
