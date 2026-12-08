@@ -307,7 +307,27 @@ Los transistores tienen muchos usos, pero estos son algunos de los principales q
 ·**Amplificación de audio y radio:** En los equipos de sonido, se amplifican las señales débiles para que tengan la suficiente potencia para mover un altavoz.
 
 ## Relés
-Los relés son un componente electrónico
+Los relés son interruptores electromecánicos que se controlan mediante elcetricidad que permiten encender o apagar circuitos de alta potencia (como una bombilla de 230V o un motor grande) utilizando una señal eléctrica muy bajita (como por ejemplo 5, 6 o 9V), en los que ambos circuitos se mantienen completamente aislados el uno del otro. 
+
+Un relé normal funciona por el elctromagnetismo, y tiene dos circuitos o partes internas que son totalmente independientes: 
+
+·**Circuito de control (Bobina electromagnética):** Es un electroimán formado por un alambre de cobre enrollado con un núcleo de metal, cuando se le aplica un voltaje pequeño, este se activa y crea un campo magnético. 
+
+·**Circuito de potencia (Contactos mecánicos):** Son unas láminas o placas de metal conductoras con un muelle que tienen tres terminales.
+
+-**Común (COM):** La entrada principal del circuito que se quiere controlar.
+
+-**Normalmente cerrado (NC):** Está tocando con COM cuando se encuentra apagado/en reposo.
+
+-**Normalmente abierto (NA):** Cuando está en reposo, está separado de COM y solo se juntan cuando se activa el relé. 
+
+Su funcionamiento es el siguiente: 
+
+Primero, cuando está en reposo, el COM está conectado junto al NC, es decir, que la bobina/circuito de excitación no está activado. Por lo tanto, la corriente no puede pasar.
+
+Segundo, cuando esta bobina se activa, se activa con ella el electroimán y atrae hacia él la pieza metálica del curcuito de excitación, se escucha un clic, por lo tanto, el muelle vence y se conecta el COM con el NA, por lo tanto permite el paso de la corriente.
+
+Tercero, cuando el circuito de excitación vuelve al reposo, el NA se separa del COM y el NC vuelve junto al COM, impidiendo de nuevo el paso de la corriente. 
 
 ### Circuito ejemplo de un relé
 El objetivo del siguiente circuito es conseguir que un motor gire en una dirección u otra según la cantidad de luz que recibe un LDR, y por tanto, la resistencia que emite este. Existen dos partes del circuito: una que alimenta el circuito de excitación donde se encuentra la LDR que gestione la resistencia y el otro el circuito del relé que regula la polaridad en las diferentes situaciones del motor
