@@ -290,8 +290,21 @@ Tenemos dos variedades de familias grandes de transistores, que dentro tienen di
 
    -**Canal P:** Se activan bajando el voltaje de la Puerta respecto al Surtidor.
 
- 
-Distribución NPN (No penetra) Código CBC 548 C. 38 veces de ganancia.
+---
+
+En este caso, no realizamos una práctica como tal, pero si que cogimos cada uno un transistor y, utilizando un polímetro y una herramienta incluida en él, puedimos averiguar de qué tipo de transistor se trataba, y que ganancia se obtenía con él (con ganancia se refiero a las veces que se multiplicaba la potencia de la corriente cuando pasaba por el transistor). 
+
+En este caso, me tocó un transistor con código CBC 548 C, en el que conseguí averiguar que era un transistor bipolar del tipo NPN con un valor de ganancia de 38. Básicamente, esa fue la práctica o situación a resolver.
+
+---
+
+Los transistores tienen muchos usos, pero estos son algunos de los principales que he encontrado:
+
+·**Control de cargas desde microcontroladoras:** Por ejemplo, una placa de Arduino que aporta aproximadamente unos 20mA, con un transistor puede controlar bombas de aguas o relés de unos 12/24V
+
+·**Electrónica digital y procesadores:** Los transistores, aunque no los veamos, están en todos lados. Si se combinan como interruptores ultrarrápidos, construyen las llamadas puertas lógicas o las memorias de cualquier ordenador o teléfono móvil.
+
+·**Amplificación de audio y radio:** En los equipos de sonido, se amplifican las señales débiles para que tengan la suficiente potencia para mover un altavoz.
 
 ## Relés
 Los relés son un componente electrónico
