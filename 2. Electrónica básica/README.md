@@ -254,6 +254,24 @@ Como las variedades de los diodos están explicadas, pasamos directamente con la
 ·**Iluminación, indicadores y pantallas**
 
 ## Transistores
+Los transistores son un componente electrónico semiconductor con tres patillas cuya función principal es realizar la función de un interruptor controlado eléctricamente o amplificar una señal pequeña a una mucho mayor. Están hechos de cristal de silicio, como los diodos, pero en vez de tener dos zonas P-N, tiene 3 que se alternan, tratadas químicamente, pudiendo ser P-N-P o N-P-N (Mas utilizados). Sus tres patillas son el Colector (C), Base (B) y Emisor (E). Su explicación a continuación:
+
+·**Colector (C):** Por aquí entra la corriente principal grande
+
+·**Base (B):** Es lo que regula la salida de la otra señal. Si no se le aplica una señal aquí, la barrera se cierra y no permite el paso, pero si se le aplica una pequeña señal o voltaje, se abre la barrera interna y deja que pase una corriente desde el colector al emisor muchísimo más grande.
+
+·**Emisor (E):** Por donde sale esa corriente.
+
+---
+
+Principalmente, cumplen dos funciones:
+
+·**Interruptor electrónico:** Permite encender o apagar una corriente muy grande usando una señal eléctrica muy pequeña.
+
+·**Amplificador:** Recoge una señal muy débil y la convierte en una muchísimo mayor, manteniendo su forma. 
+
+
+ 
 Distribución NPN (No penetra) Código CBC 548 C. 38 veces de ganancia.
 
 ## Relés
