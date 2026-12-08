@@ -270,6 +270,25 @@ Principalmente, cumplen dos funciones:
 
 ·**Amplificador:** Recoge una señal muy débil y la convierte en una muchísimo mayor, manteniendo su forma. 
 
+---
+
+Aquí tenemos una imagen real y su símbolo eléctrico:
+
+---
+
+Tenemos dos variedades de familias grandes de transistores, que dentro tienen diferentes tipos:
+
+·**Transistores bipolares:** Se controlan mediante una pequeña corriente que entra por la Base. Tienen las tres patillas que hemos mencionado antes, Colector, Base y Emisor.
+
+ -**N-P-N:** Son los más comunes, se envía la corriente a la Base y luego el aumento se deja pasar desde el Colector al Emisor
+
+ -**P-N-P:** Se utilizan menos, y se utilizan al revés, la base se conecta al negativo y la corriente pasa desde el Emisor al Colector.
+
+·**Transistores de Efecto de Campo:** Se controlan mediante voltaje, y soportan cargas mucho más potentes sin apenas calentarse. Tienen tres patillas al igual que los otros, pero se llaman de diferente manera, Puerta o Gate (G), Drenador (D) y Surtidor (S).
+
+ -**Canal N:** Se activan aplicando un voltaje positivo a la Puerta. 
+
+ -**Canal P:** Se activan bajando el voltaje de la Puerta respecto al Surtidor.
 
  
 Distribución NPN (No penetra) Código CBC 548 C. 38 veces de ganancia.
