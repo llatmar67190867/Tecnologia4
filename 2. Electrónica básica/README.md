@@ -1,7 +1,3 @@
-<p align="center">
-<img src="Imágenes/Electrónica básica 2.png" width="300" height="300" />
-</p>
-
 # Electrónica básica
 Bienvenidos a este segundo proyecto de la asignatura, Electrónica básica. Aquí vamos a ver y analizar los distintos componentes que podemos utilizar en un circuito. Vamos a dividir este README en varios apartados en referencia a cada componente. Nos vamos a centrar en qué son, para qué sirven, su funcionamiento interno, su símbolo eléctrico, una imagen real, algunas aplicaciones o usos que les podamos dar y las distintas variedades que tienen. **Quiero aclarar que para la realización de la documentación de los diferentes componentes he utilizado la IA de Google, Gemini, que me ha aportado ayuda en base a la búsqueda de alguna información que no conocía o fuentes donde buscar información relevante. A medida que me aportaba la información, yo he ido redactando con mis palabras para posteriormente aplicar y reflejar en el cuaderno mis conocimientos.**
 
@@ -9,7 +5,19 @@ Bienvenidos a este segundo proyecto de la asignatura, Electrónica básica. Aqu�
 Las resistencias fijas son un componente electrónico y su función principal es oponerse al paso de la corriente eléctrica con un valor de resistencia único y constante que no se puede cambiar. Esta, transforma parte de la energía en calor y provoca una caída de tensión en sus extremos. Este valor ya viene de fábrica, y no se puede modificar. Para eso ya tenemos las resistencias variables, que veremos ahora. Por dentro están compuestas por un núcleo aislante de cerámica cubierto por una capa de material resistivo, como el carbono o alguna aleación metálica, conectado a las dos patillas y protegido finalmente por una capa de pintura o resina. Justo debajo podemos ver una imagen de una resistencia fija, en la que nos podemos fijar que tiene dos patillas y diferentes líneas de color, las cuales veremos posteriormente. También podemos observar una imagen con su símbolo eléctrico:
 
 <p align="center">
-<img src="Imágenes/RESISTENCIA RRBG.png" width="300" height="300" />
+<img src="Imágenes/Dominio Público/RESISTENCIAA.jpg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/RESISTENCIA.jpeg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 ---
