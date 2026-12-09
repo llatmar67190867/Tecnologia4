@@ -355,7 +355,7 @@ Tiene la misma forma que un diodo normal-Lorenzo Manuel Latorre Martínez-Domini
 </p>
 
 <p align="center">
-Lorenzo Manuel Latorre Martínez-CC BY-SA 3.0
+Kormoran-CC BY-SA 3.0
 </p>
 
 ---
@@ -563,6 +563,16 @@ El objetivo del siguiente circuito es conseguir que un motor gire en una direcci
 </p>
 
 <p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
 <img src="Imágenes/CIRCUITO SIMBÓLICO RELÉ.PNG" width="1000" height="800" />
 </p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+
 
