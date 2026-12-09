@@ -574,5 +574,51 @@ Lorenzo Manuel Latorre Martínez-Dominio Público
 Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
+---
+
+Voy a ir paso a paso primero explicando la función que tiene cada componente en el circuito y posteriormente el circuito en su totalidad, es decir, qué pasos sigue:
+
+·**Pila de 6V:** Suministra la tensión necesaria para alimentar la etapa de control, es decir, el circuito de excitación (la bobina del relé).
+
+·**LDR:** Detecta el nivel de luz que hay en el ambiente y cambia su resistencia en función de la luz que haya (como ya sabemos, cuanta menos luz, más resistencia, y al revés).
+
+·**Potenciómetro o en mi caso resistencia equivalente:** Actúa como un divisor de tensión trabajando con el LDR, que permite regular la cantidad de luz necesaria con la que se activa el circuito, pudiendo ser un potenciómetro o una resistencia equivalente.
+
+·**Resistencia de 2'2KΩ:** Limita la corriente que circula a través del transmisor para que no se dañe.
+
+·**Transistor NPN:** Actúa como interruptor, que activa la bobina del relé cuando recibe corriente, previamente permitiendo el paso de la corriente desde el colector al emisor. 
+
+·**Diodo:** Protege al transistor al absorber la corriente inversa que genera la bobina del relé cuando se apaga o deja de estar alimentada.
+
+·**Bobina del relé:** Es un electroimán, como he explicado antes, que cuando recibe corriente crea un campo magnético que cambia de posición las patillas del relé.
+
+·**Contactos del relé:** Se abren y se cierran dependiendo de si la bobina está cargada o no. Son los encargados de cambiar el sentido del giro del motor dependiendo de los contactos activados en un momento concreto.
+
+·**Fuente de alimentación dirigida a los comunes del relé:** Proporciona la energía al relé que mueve el motor.
+
+·**Motor:** La electricidad que recibe desde el relé la transforma en movimiento, como ya sabemos.
+
+---
+
+Ahora paso a explicar paso a paso el funcionamiento del circuito. Ya conocemos la función que tiene cada componente, pero no como se conjuntan entre ellos:
+
+1. La pila de 6V alimenta el circuito de control. A través de todos los componentes que vemos en el circuito se activa la bobina del relé. Proporciona una tensiuón contínua entre la parte de arriba (positivo) y parte de abajo (negativo) del circuito.
+
+2. La LDR y el potenciómetro o resistencia equivalente dividen la tensión según la luz y la cantidad de resistencia estipulada. Según cuanta luz le llegue al LDR y según la cantidad de resistencia que tenga el potenciómetro o la resistencia fija, cambia la tensión en el punto medio que comparten.
+
+3. La corriente llega a la base del transistor a través de la resistencia fija de 2'2KΩ. Si la tensión en ese punto medio anterior es la suficiente para que la base permita al emisor el paso de una corriente mayor, empieza a circular la corriente limitada por la resistencia.
+
+4. EL transistor comienza a funcionar. Permite el paso de la corriente entre el emisor y el colector, la cual se dirige directamente hacia la bobina del relé.
+
+5. Se activa la bobina del relé y genera ese campo magnético que acciona la plaquita de la bobina y cambia de posición las patillas del relé. Los contactos del relé pasan de estar en reposo a estar activos, del NC al NA. Para que se invierta el sentido de giro del motor, el positivo y el negativo que salen del motor tienen que estar en diferentes posiciones en los dos conmutadores de este relé en cuestión. Quiero decir, si en el primer conmutador el positivo del motor está en NC y el negativo en NA, en el otro conmutador tienen que estar al revés, positivo en NA y negativo en NC, para que al cambiar las patillas, se cambie el sentido de giro y también la polaridad con él.
+
+6. Al cambiar de posición los conmutadores del relé, se invierte el sentido de giro del motor, cumpliendo el objetivo establecido con él.
+
+7. Al dejarse de activar el transistor, es decir, la intensidad de la luz del LDR cambia, la bobina del relé se desactiva, las patillas de los conmuadores vuelven a su sitio, y la energía inversa que descarga la bobina del relé la recoge el diodo, protegiendo al transistor para que no se estropee.
+
+---
+
+Este sería básicamente el circuito en cuestión, y con esto finalizo mi apartado de electrónica digital. Ha sido un proceso de aprendizaje bastante amplio con el que he aprendido mucho. Me ha aportado diferentes conocimientos que no conocía, y que me gustaría seguir ampliando. 
+
 
 
