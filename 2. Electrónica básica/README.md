@@ -25,7 +25,11 @@ Lorenzo Manuel Latorre Martínez-Dominio Público
 Al contrario que otros componentes, estas no tienen polaridad, esto quiere decir que da igual en que sentido pongas sus dos patillas que tiene, puedes conectarlas al positivo y negativo o al revés. Su unidad de medida son los ohmios (Ω), que miden la cantidad de resistencia, como su nombre indica, que se opone a la corriente. Podemos identificar cuantos ohmios tiene según las bandas de color que he mencionado antes. Según el color, obtienen un valor u otro. Para eso, podemos fijarnos en una tabla de referencia con la que identificamos los valores fácilmente, con los distintos códigos de color y la tolerancia, que explicaré ahora. Podemos ver una imagen justo debajo:
 
 <p align="center">
-<img src="Imágenes/CÓDIGOS DE COLOR RESISTENCIAS.png" width="500" height="500" />
+<img src="Imágenes/Dominio Público/fresistencais.jpg" width="600" height="600" />
+</p>
+
+<p align="center">
+Alejandro Reyes Delgado-Dominio Público
 </p>
 
 ---
@@ -73,6 +77,22 @@ Un potenciómetro es una resistencia variable que tiene tres terminales. Este pe
 
 Debajo podemos ver una imagen del potenciómetro, como los que tenemos en el instituto, y también su símbolo eléctrico en un circuito:
 
+<p align="center">
+<img src="Imágenes/Dominio Público/POTENCIÓMETRO.jpg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/POTEN.jpeg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 ---
 
 Hicimos una práctica con una práctica con el potenciómetro que consistía en comprobar lo que he explicado antes, comprobar que los dos tramos del potenciómetro marcados por la posición de la patilla que pusimos de forma aleatoria nos diera con las suma de estos el valor total de la resistencia del potenciómetro. Pusimos la patilla en una posición aleatoria, como he dicho antes. Para realizar las mediciones, necesitamos un polímetro. Conectamos la punta positiva a uno de los terminales del arco resistivo (1 o 3) y la punta negativa al terminal 2, el cursor (aunque da igual cual punta conectemos a cada terminal porque no tiene polaridad, pero nosotros lo hicimos así). Primero, conectando en la patilla 1, nos dio un valor de 240KΩ. Posteriormente, en la patilla 3, 103KΩ. Si sumamos estos dos valores, nos da 303KΩ, y comparando con el valor total del potenciómetro, que era de 435KΩ, observamos como no concuerda con el valor total. Esto, básicamente, la única explicación que tiene es que el potenciómetro estaba desgastado o estropeado por tanto uso que se le había dado.
@@ -93,6 +113,22 @@ Una LDR o fotorresistencia es una resistencia variable cuyo valor de resistencia
 ---
 
 Aquí podemos ver una imagen real y su símbolo eléctrico:
+
+<p align="center">
+<img src="Imágenes/Dominio Público/LDR.jpg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/LDR.jpeg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
 
 ---
 
