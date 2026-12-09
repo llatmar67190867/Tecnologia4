@@ -226,7 +226,7 @@ Aquí vemos una imagen real y su símbolo eléctrico:
 </p>
 
 <p align="center">
-**Tiene la misma forma que una NTC** Lorenzo Manuel Latorre Martínez-Dominio Público
+Tiene la misma forma que una NTC-Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 <p align="center">
@@ -347,7 +347,7 @@ Aquí podemos ver una imagen real y su símbolo eléctrico:
 </p>
 
 <p align="center">
-**Tiene la misma forma que un diodo normal** Lorenzo Manuel Latorre Martínez-Dominio Público
+Tiene la misma forma que un diodo normal-Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 <p align="center">
