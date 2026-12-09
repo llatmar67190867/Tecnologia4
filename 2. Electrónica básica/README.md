@@ -432,7 +432,7 @@ Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 <p align="center">
-**Transistor NPN** -Alejandro Reyes Delgado-Dominio Público
+Transistor NPN-Alejandro Reyes Delgado-Dominio Público
 </p>
 
 <p align="center">
@@ -440,7 +440,7 @@ Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 <p align="center">
-**Transistor PNP** -Alejandro Reyes Delgado-Dominio Público
+Transistor PNP-Alejandro Reyes Delgado-Dominio Público
 </p>
 
 ---
@@ -517,7 +517,7 @@ Tercero, cuando el circuito de excitación vuelve al reposo, el NA se separa del
 Aquí vemos una imagen real y su símbolo eléctrico:
 
 <p align="center">
-<img src="Imágenes/Dominio Público/RESISTENCIAA.jpg" width="300" height="300" />
+<img src="Imágenes/Dominio Público/RELÉ.jpg" width="300" height="300" />
 </p>
 
 <p align="center">
@@ -525,7 +525,7 @@ Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 <p align="center">
-<img src="Imágenes/Símbolos eléctricos/RESISTENCIA.jpeg" width="300" height="300" />
+<img src="Imágenes/Símbolos eléctricos/RELÉ.jpeg" width="300" height="300" />
 </p>
 
 <p align="center">
