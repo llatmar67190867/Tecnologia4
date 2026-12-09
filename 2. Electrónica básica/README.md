@@ -226,7 +226,7 @@ Aquí vemos una imagen real y su símbolo eléctrico:
 </p>
 
 <p align="center">
-Lorenzo Manuel Latorre Martínez-Dominio Público
+**Tiene la misma forma que una NTC** Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 <p align="center">
@@ -260,7 +260,7 @@ Al aplicarle un voltaje, las cargas eléctricas se acumulan en las placas. Este 
 Podemos ver una imagen real y su símbolo eléctrico: 
 
 <p align="center">
-<img src="Imágenes/Dominio Público/COONDENSADOR.jpg" width="300" height="300" />
+<img src="Imágenes/Dominio Público/CONDENSADOR.jpg" width="300" height="300" />
 </p>
 
 <p align="center">
@@ -347,11 +347,11 @@ Aquí podemos ver una imagen real y su símbolo eléctrico:
 </p>
 
 <p align="center">
-Lorenzo Manuel Latorre Martínez-Dominio Público
+**Tiene la misma forma que un diodo normal** Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 <p align="center">
-<img src="Imágenes/Símbolos eléctricos/ZENER.png" width="300" height="300" />
+<img src="Imágenes/Dominio Público/ZENER.png" width="300" height="300" />
 </p>
 
 <p align="center">
