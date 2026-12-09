@@ -168,6 +168,22 @@ Las resistencias NTC son resistencias variables cuyo valor de resistencia dismin
 
 Aquí podemos ver una imagen real y su símbolo eléctrico:
 
+<p align="center">
+<img src="Imágenes/Dominio Público/NTC.jpg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/NTC.jpeg" width="300" height="300" />
+</p>
+
+<p align="center">
+Tolopito-Dominio Público
+</p>
+
 ---
 
 Existen distintas variedades de estas resistencias variables:
@@ -205,6 +221,22 @@ Las resistencias PTC son resistencias variables que aumentan su valor de resiste
 
 Aquí vemos una imagen real y su símbolo eléctrico:
 
+<p align="center">
+<img src="Imágenes/Dominio Público/NTC.jpg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/PTC.jpeg" width="300" height="300" />
+</p>
+
+<p align="center">
+Tolopito-Dominio Público
+</p>
+
 ---
 
 Como ya hemos hablado de sus variantes cuando hemos explicado su funcionamiento interno, vamos a pasar directamente a sus aplicaciones:
@@ -228,9 +260,20 @@ Al aplicarle un voltaje, las cargas eléctricas se acumulan en las placas. Este 
 Podemos ver una imagen real y su símbolo eléctrico: 
 
 <p align="center">
-<img src="Imágenes/CONDENSADOR.jpg" width="300" height="400" />
+<img src="Imágenes/Dominio Público/COONDENSADOR.jpg" width="300" height="300" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/CONDENSADOR.jpeg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
 ---
 
 Los principales tipos de condensadores son los siguientes:
@@ -274,6 +317,22 @@ Su funcionamiento interno es el siguiente: Está hecho de un cristal semiconduct
 
 Aquí podemos ver una imagen y su símbolo eléctrico:
 
+<p align="center">
+<img src="Imágenes/Dominio Público/DIODO.jpg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/DIODO.jpeg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 ---
 
 ### Diodo Zener
@@ -283,6 +342,22 @@ Este es un tipo de diodo especial diseñado para conducir la corriente en sentid
 
 Aquí podemos ver una imagen real y su símbolo eléctrico:
 
+<p align="center">
+<img src="Imágenes/Dominio Público/DIODO.jpg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/ZENER.png" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-CC BY-SA 3.0
+</p>
+
 ---
 
 ### Diodo LED
@@ -291,6 +366,22 @@ El diodo LED es un tipo de diodo que emite luz cuando la corriente eléctrica pa
 ---
 
 Aquí podemos ver una imagen real y su símbolo eléctrico:
+
+<p align="center">
+<img src="Imágenes/Dominio Público/LED.jpg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/LED.jpeg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
 
 ---
 
@@ -323,6 +414,34 @@ Los transistores son un componente electrónico semiconductor con tres patillas 
 ·**Base (B):** Es lo que regula la salida de la otra señal. Si no se le aplica una señal aquí, la barrera se cierra y no permite el paso, pero si se le aplica una pequeña señal o voltaje, se abre la barrera interna y deja que pase una corriente desde el colector al emisor muchísimo más grande.
 
 ·**Emisor (E):** Por donde sale esa corriente.
+
+---
+
+Podemos ver una imagen real y su símbolo eléctrico:
+
+<p align="center">
+<img src="Imágenes/TRANSISTOR.jpg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/NPN.png" width="300" height="300" />
+</p>
+
+<p align="center">
+**Transistor NPN** -Alejandro Reyes Delgado-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/PNP.png" width="300" height="300" />
+</p>
+
+<p align="center">
+**Transistor PNP** -Alejandro Reyes Delgado-Dominio Público
+</p>
 
 ---
 
@@ -396,6 +515,22 @@ Tercero, cuando el circuito de excitación vuelve al reposo, el NA se separa del
 ---
 
 Aquí vemos una imagen real y su símbolo eléctrico:
+
+<p align="center">
+<img src="Imágenes/Dominio Público/RESISTENCIAA.jpg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
+<img src="Imágenes/Símbolos eléctricos/RESISTENCIA.jpeg" width="300" height="300" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
 
 ---
 
