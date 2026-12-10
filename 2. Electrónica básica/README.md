@@ -618,7 +618,7 @@ Ahora paso a explicar paso a paso el funcionamiento del circuito. Ya conocemos l
 
 ---
 
-Este sería básicamente el circuito en cuestión, y con esto finalizo mi apartado de electrónica digital. Ha sido un proceso de aprendizaje bastante amplio con el que he aprendido mucho. Me ha aportado diferentes conocimientos que no conocía, y que me gustaría seguir ampliando. 
+Este sería básicamente el circuito en cuestión, y con esto finalizo mi apartado de electrónica analógica. Ha sido un proceso de aprendizaje bastante amplio con el que he aprendido mucho. Me ha aportado diferentes conocimientos que no conocía, y que me gustaría seguir ampliando. 
 
 
 
