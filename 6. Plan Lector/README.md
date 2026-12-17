@@ -25,12 +25,12 @@ En definitiva, la electrónica digital ha cambiado por completo nuestra forma de
 
 ## Preguntas a responder
 
-·**¿Qué es la electrónica digital?**
+·**¿Qué es la electrónica digital?** La electrónica digital es una de las ramas de la electrónica. A su vez, es una de las bases de la tecnología moderna. Ha revolucionado la manera en que procesamos y trasmitimos información. 
 
-·**¿En qué se basa el funcionamiento de la electrónica digital?**
+·**¿En qué se basa el funcionamiento de la electrónica digital?** Trabaja con señales discretas, que significa que solo tienen un número limitado de valores, en la que generalmente se utilizan únicamente dos: 0 y 1. Esto se diferencia de la electrónica analógica, la cual utiliza señales continuas. Sin embargo, la digital, se basa en el sistema binario para representar y manipular datos.
 
-·**¿Qué ventajas nos ofrece la electrónica digital?**
+·**¿Qué ventajas nos ofrece la electrónica digital?** Gracias a su precisión y fiabilidad, ha permitido el desarrollo de tecnologías avanzadas en áreas como la informática, las telecomunicaciones y la automatización industrial, además de la medicina, microprocesadores y nanotecnología. 
 
-·**¿Por qué no le afecta el ruido eléctrico? ¿Puede originar ruido eléctrico? ¿Qué problemas origina esto?**
+·**¿Por qué no le afecta el ruido eléctrico? ¿Puede originar ruido eléctrico? ¿Qué problemas origina esto?** No le afecta el ruido eléctrico debido a que únicamente cuenta con dos valores o estados bien definidos, a diferencia de la electrónica analógica. Si, puede generarlo, pero es menos probable debido a lo que he mencionado antes, por sus dos estados o valores bien definidos.
 
-·**Pensando en nuestro día a día, ¿dónde crees que se estás usando la electrónica digital?**
+·**Pensando en nuestro día a día, ¿dónde crees que estás usando la electrónica digital?** Básicamente, utilizamos la electrónica digital en todos los dispositivos que tocamos en nuestro día a día, como en los ordenadores, teléfonos móviles, consolas, tablets o interruptores de la luz, por ejemplo.
