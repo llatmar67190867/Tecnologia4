@@ -15,7 +15,7 @@ Ahora que ya sabes en qué consiste la electrónica digital, a continuación, de
 
 **Mayor resistencia al ruido:** una de las principales ventajas de la electrónica digital frente a la analógica es su resistencia a las interferencias y al ruido eléctrico. Como las señales digitales solo tienen dos estados bien definidos, es menos probable que se produzcan errores debido a fluctuaciones o distorsiones en la señal.
 
-**Capacidad de almacenamiento y procesamiento de datos: la electrónica digital permite almacenar y manipular grandes volúmenes de información mediante memorias digitales y procesadores. Esto ha hecho posible la creación de ordenadores, teléfonos inteligentes y otros dispositivos que pueden ejecutar tareas complejas con rapidez y eficiencia.
+**Capacidad de almacenamiento y procesamiento de datos:** la electrónica digital permite almacenar y manipular grandes volúmenes de información mediante memorias digitales y procesadores. Esto ha hecho posible la creación de ordenadores, teléfonos inteligentes y otros dispositivos que pueden ejecutar tareas complejas con rapidez y eficiencia.
 
 **Facilidad de programación y automatización:** los circuitos digitales pueden ser programados para realizar funciones específicas mediante software. Esto permite la automatización de procesos en distintos ámbitos, como la industria, la medicina y las telecomunicaciones, facilitando el desarrollo de sistemas inteligentes y controlados por microprocesadores.
 
